@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Lab | Interactive Learning Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%); }
+        .accent-glow { box-shadow: 0 0 20px rgba(99, 102, 241, 0.3); }
+    </style>
+</head>
+<body class="bg-[#0F172A] text-slate-200 antialiased">
+
+    <nav class="fixed w-full z-50 glass py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-cyan-400">
+                AI LAB
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#hero" class="hover:text-cyan-400 transition">Home</a>
+                <a href="#concepts" class="hover:text-cyan-400 transition">Concepts</a>
+                <a href="#demo" class="hover:text-cyan-400 transition">Interactive Demo</a>
+                <a href="#stats" class="hover:text-cyan-400 transition">Insights</a>
+            </div>
+            <a href="#cta" class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2 rounded-full text-sm font-semibold transition accent-glow">
+                Get Started
+            </a>
+        </div>
+    </nav>
+
+    <section id="hero" class="min-h-screen flex items-center pt-20 hero-gradient px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                    The Future of Learning: <span class="text-indigo-400 text-6xl">Interactive AI Study Assistants.</span>
+                </h1>
+                <p class="text-slate-400 text-lg max-w-lg">
+                    Transform static documents into dynamic e-learning lessons. Our platform uses a blended approach of text and digital interactivity to enhance comprehension and retention.
+                </p>
+                <div class="flex space-x-4 pt-4">
+                    <button class="bg-indigo-600 px-8 py-3 rounded-lg font-bold hover:translate-y-[-2px] transition">Explore Lab</button>
+                    <button class="border border-slate-700 px-8 py-3 rounded-lg font-bold hover:bg-slate-800 transition">Watch Demo</button>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -inset-4 bg-indigo-500/20 blur-3xl rounded-full"></div>
+                <div class="relative glass rounded-2xl p-8 border-indigo-500/30">
+                    <div class="space-y-4">
+                        <div class="h-2 w-20 bg-indigo-400 rounded"></div>
+                        <div class="h-4 w-full bg-slate-700 rounded"></div>
+                        <div class="h-4 w-5/6 bg-slate-700 rounded"></div>
+                        <div class="grid grid-cols-3 gap-4 pt-4">
+                            <div class="h-20 bg-indigo-900/40 border border-indigo-400/20 rounded-lg flex items-center justify-center text-xs">Analysis</div>
+                            <div class="h-20 bg-cyan-900/40 border border-cyan-400/20 rounded-lg flex items-center justify-center text-xs">Synthesis</div>
+                            <div class="h-20 bg-violet-900/40 border border-violet-400/20 rounded-lg flex items-center justify-center text-xs">Output</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="concepts" class="py-24 bg-slate-900/50 px-6">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">Personalized Intelligence for Every Learner.</h2>
+            <p class="text-slate-400">Bridging the gap between hardware tools and AI software brains.</p>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="glass p-8 rounded-2xl hover:border-indigo-500/50 transition-all duration-300 group">
+                <div class="w-12 h-12 bg-indigo-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:bg-indigo-500 transition">
+                    <svg class="w-6 h-6 text-indigo-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Contextual Analysis</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Instantly analyze complex texts, legal papers, or academic journals to identify core concepts and hidden structures.</p>
+            </div>
+            <div class="glass p-8 rounded-2xl hover:border-cyan-500/50 transition-all duration-300 group">
+                <div class="w-12 h-12 bg-cyan-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cyan-500 transition">
+                    <svg class="w-6 h-6 text-cyan-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Skill Identification</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Our AI identifies parts of speech, grammar, and technical logic in real-time, providing an active feedback loop for students.</p>
+            </div>
+            <div class="glass p-8 rounded-2xl hover:border-violet-500/50 transition-all duration-300 group">
+                <div class="w-12 h-12 bg-violet-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:bg-violet-500 transition">
+                    <svg class="w-6 h-6 text-violet-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Dynamic Summarization</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Turn exhaustive PDFs into actionable, high-level executive summaries without losing critical contextual details.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto bg-white/5 border border-slate-700 rounded-3xl overflow-hidden">
+            <div class="bg-slate-800/50 px-6 py-4 flex items-center justify-between border-b border-slate-700">
+                <div class="flex space-x-2">
+                    <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                    <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                </div>
+                <span class="text-xs text-slate-500 font-mono italic">ai_analysis_v3.doc</span>
+            </div>
+            <div class="p-10 space-y-8">
+                <h3 class="text-2xl font-bold italic">Interactive Experience Lab</h3>
+                <p class="text-lg leading-relaxed text-slate-300">
+                    Hover over the underlined terms to see how the <span class="border-b-2 border-cyan-400 cursor-help hover:bg-cyan-400/20 transition-all">AI-Engine</span> processes information. In this model, 
+                    <span class="border-b-2 border-indigo-400 cursor-help hover:bg-indigo-400/20 transition-all">Natural Language Processing</span> is utilized to convert 
+                    <span class="border-b-2 border-violet-400 cursor-help hover:bg-violet-400/20 transition-all">Static Data</span> into functional knowledge objects.
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6">
+                    <button class="text-xs border border-indigo-500/30 rounded-full py-2 px-4 hover:bg-indigo-500 transition">Highlight Nouns</button>
+                    <button class="text-xs border border-cyan-500/30 rounded-full py-2 px-4 hover:bg-cyan-500 transition">Show Logic</button>
+                    <button class="text-xs border border-slate-700 rounded-full py-2 px-4 hover:bg-slate-800 transition">Clear AI Path</button>
+                    <button class="text-xs bg-indigo-600 rounded-full py-2 px-4">Generate Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="py-20 bg-indigo-600 text-white">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div>
+                <div class="text-5xl font-bold mb-2">95%</div>
+                <div class="text-indigo-100 text-sm">Engagement Increase</div>
+            </div>
+            <div>
+                <div class="text-5xl font-bold mb-2">100+</div>
+                <div class="text-indigo-100 text-sm">Subjects Supported</div>
+            </div>
+            <div>
+                <div class="text-5xl font-bold mb-2">Instant</div>
+                <div class="text-indigo-100 text-sm">AI Summarization</div>
+            </div>
+            <div>
+                <div class="text-5xl font-bold mb-2">24/7</div>
+                <div class="text-indigo-100 text-sm">Learning Access</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="py-32 px-6">
+        <div class="max-w-4xl mx-auto glass p-12 rounded-[3rem] text-center border-indigo-500/20 accent-glow">
+            <h2 class="text-4xl font-bold mb-6 leading-tight">Ready to Build Your <br>Intelligent Library?</h2>
+            <p class="text-slate-400 mb-10 max-w-md mx-auto">
+                Join our waiting list to stay updated with the latest software applications and AI e-learning tools.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <input type="email" placeholder="Enter your email" class="bg-slate-800 border border-slate-700 rounded-xl px-6 py-4 w-full md:w-80 focus:outline-none focus:border-indigo-500 transition">
+                <button class="bg-indigo-600 hover:bg-indigo-500 px-10 py-4 rounded-xl font-bold transition">Launch Your Lab</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-slate-800 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 AI LAB Platform. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
